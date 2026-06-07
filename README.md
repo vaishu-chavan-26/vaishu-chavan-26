@@ -43,14 +43,26 @@ Currently, I am focused on Data Analytics, Time Series Forecasting, Machine Lear
 ### ☁️ AWS Cost Optimizer
 
 * Analyzed AWS resource utilization and cloud spending.
-* Identified cost optimization opportunities across services.
+* Identified cost optimization opportunities across AWS services.
 * Worked with EC2, S3, IAM, Lambda, and CloudWatch.
 
 ### ⚙️ Flask CI/CD Application
 
-* Developed a Flask web application.
-* Implemented CI/CD workflows using GitHub Actions.
-* Automated build, testing, and deployment processes.
+* Developed a Flask web application with automated CI/CD workflows.
+* Configured GitHub Actions for build, testing, and deployment.
+* Applied DevOps practices to improve development efficiency.
+
+### 🌐 AWS S3 Static Website Hosting
+
+* Hosted and managed a static website using AWS S3.
+* Configured bucket policies and website hosting settings.
+* Learned cloud deployment and storage management concepts.
+
+### 🌳 Daily Reflection Tree
+
+* Developed a personal productivity and reflection tracking application.
+* Designed an intuitive interface for recording daily reflections.
+* Focused on user engagement and self-improvement tracking.
 
 ---
 
